@@ -1,0 +1,16 @@
+[project]
+name = "nginx-logrot"
+version = "0.1.0"
+description = "Size-based rotation for nginx access logs."
+requires-python = ">=3.10"
+authors = [{ name = "ladik199712008" }]
+
+[project.scripts]
+logrot = "logrot.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["logrot"]
